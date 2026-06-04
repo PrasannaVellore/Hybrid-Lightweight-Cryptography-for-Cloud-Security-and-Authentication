@@ -1,0 +1,15 @@
+Device name	DESKTOP-SEPKRID
+Processor	Intel(R) Core(TM) i5-14400F   2.50 GHz
+Installed RAM	8.00 GB (7.80 GB usable)
+Device ID	7A73B090-3127-4B57-94D1-CB6A39A3F094
+Product ID	00331-10000-00001-AA094
+System type	64-bit operating system, x64-based processor
+Pen and touch	No pen or touch input is available for this display
+
+
+Edition	Windows 11 Pro
+Version	21H2
+Installed on	‎1/‎29/‎2026
+OS build	22000.2538
+Experience	Windows Feature Experience Pack 1000.22001.1000.0
+
